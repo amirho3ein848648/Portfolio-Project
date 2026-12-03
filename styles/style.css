@@ -1,0 +1,35 @@
+/* =================header styles============ */
+
+.main-header {
+  padding: 30px 15%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main-header .logo-wrapper {
+  display: flex;
+  gap: 6px;
+}
+.main-header .nav-list {
+  display: flex;
+  gap: 1rem;
+  padding: 0 0.5rem;
+}
+.main-header .nav-list .nav-link {
+  color: #abb2bf;
+  padding: 0 0.5rem;
+  transition: all 0.3s;
+}
+/* making home white */
+.main-header .nav-list .nav-link.active {
+  color: white;
+}
+/* hover effect */
+.main-header .nav-list .nav-link:hover {
+  color: white;
+}
+/* making # purple */
+.main-header .nav-list .nav-link .sharp-sign {
+  color: #c778dd;
+}
