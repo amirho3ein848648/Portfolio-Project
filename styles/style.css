@@ -33,3 +33,75 @@
 .main-header .nav-list .nav-link .sharp-sign {
   color: #c778dd;
 }
+/* ================banner styles ================*/
+.Amir-banner-container {
+  position: relative;
+display: flex;
+justify-content: space-between;
+align-items: center;
+width: 70%;
+margin: 0 auto;
+gap: 2rem;
+
+}
+/* left */
+.Amir-banner-container .left-section {
+  
+  margin: 4rem 0;
+}
+.Amir-banner-container .left-section .banner-title {
+  font-size: 2.4rem;
+}
+.Amir-banner-container .left-section .banner-title-hilight {
+  color: #C778DD;
+}
+.Amir-banner-container .left-section .banner-text {
+  margin: 2rem 0;
+  font-size: 1.2rem;
+  color: #ABB2BF;
+}
+.Amir-banner-container .left-section .banner-link {
+  padding: 8px 12px;
+  color: white;
+  border: 1px solid #C778DD;
+  background-color: #282C33;
+  font-size: 1rem;
+  transition: all .4s;
+}
+/* hover effect btn */
+.Amir-banner-container .left-section .banner-link:hover{
+  background-color: hsl(287, 60%, 67%,20%);
+}
+/* right */
+.Amir-banner-container .right-section{
+
+}
+.Amir-banner-container .banner-job{
+border: 1px solid #C778DD;
+letter-spacing: 4px;
+ font-size: 1.2rem;
+ padding: 0.6rem;
+position: absolute;
+right: 35%;
+
+
+
+}
+.Amir-banner-container .banner-name{
+ position: absolute;
+right: 16%;
+top: 15.4rem;
+  padding: 0.6rem;
+border: 1px solid #ABB2BF;
+  font-size: 1.2rem;
+
+letter-spacing: 4px;
+color: #C778DD;
+}
+.Amir-banner-container .banner-shape{
+  position: absolute;
+  top: 30%;
+right: 5%;
+
+
+}
