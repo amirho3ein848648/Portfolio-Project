@@ -1,0 +1,29 @@
+/* =============projects styles================ */
+.container {
+  width: 70%;
+  margin: 0 auto;
+
+  margin-top: 7rem;
+}
+.container .title-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .title-box .title {
+  display: flex;
+  font-size: 2rem;
+  font-weight: 400;
+  position: relative;
+}
+/* purple line */
+.container .title-box .title::after {
+  content: "";
+  background-color: #c778dd;
+  width: 512px;
+  height: 1px;
+  position: absolute;
+  left: 11.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
