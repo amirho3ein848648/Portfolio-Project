@@ -36,72 +36,187 @@
 /* ================banner styles ================*/
 .Amir-banner-container {
   position: relative;
-display: flex;
-justify-content: space-between;
-align-items: center;
-width: 70%;
-margin: 0 auto;
-gap: 2rem;
-
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%;
+  margin: 0 auto;
+  gap: 2rem;
 }
 /* left */
 .Amir-banner-container .left-section {
-  
   margin: 4rem 0;
 }
 .Amir-banner-container .left-section .banner-title {
   font-size: 2.4rem;
 }
 .Amir-banner-container .left-section .banner-title-hilight {
-  color: #C778DD;
+  color: #c778dd;
 }
 .Amir-banner-container .left-section .banner-text {
   margin: 2rem 0;
   font-size: 1.2rem;
-  color: #ABB2BF;
+  color: #abb2bf;
 }
 .Amir-banner-container .left-section .banner-link {
   padding: 8px 12px;
   color: white;
-  border: 1px solid #C778DD;
-  background-color: #282C33;
+  border: 1px solid #c778dd;
+  background-color: #282c33;
   font-size: 1rem;
-  transition: all .4s;
+  transition: all 0.4s;
 }
 /* hover effect btn */
-.Amir-banner-container .left-section .banner-link:hover{
-  background-color: hsl(287, 60%, 67%,20%);
+.Amir-banner-container .left-section .banner-link:hover {
+  background-color: hsl(287, 60%, 67%, 20%);
 }
 /* right */
-.Amir-banner-container .right-section{
-
+.Amir-banner-container .right-section {
 }
-.Amir-banner-container .banner-job{
-border: 1px solid #C778DD;
-letter-spacing: 4px;
- font-size: 1.2rem;
- padding: 0.6rem;
-position: absolute;
-right: 35%;
-
-
-
-}
-.Amir-banner-container .banner-name{
- position: absolute;
-right: 16%;
-top: 15.4rem;
+.Amir-banner-container .banner-job {
+  border: 1px solid #c778dd;
+  letter-spacing: 4px;
+  font-size: 1.2rem;
   padding: 0.6rem;
-border: 1px solid #ABB2BF;
+  position: absolute;
+  right: 35%;
+}
+.Amir-banner-container .banner-name {
+  position: absolute;
+  right: 16%;
+  top: 15.4rem;
+  padding: 0.6rem;
+  border: 1px solid #abb2bf;
   font-size: 1.2rem;
 
-letter-spacing: 4px;
-color: #C778DD;
+  letter-spacing: 4px;
+  color: #c778dd;
 }
-.Amir-banner-container .banner-shape{
+.Amir-banner-container .banner-shape {
   position: absolute;
   top: 30%;
-right: 5%;
+  right: 5%;
+}
+/* ======================slogan styles================ */
+.slogan-container {
+  text-align: center;
+}
 
+.slogan-container .slogan-box {
+  position: relative;
+  display: inline-block;
+  border: 1px solid #abb2bf;
+  padding: 1.5rem 2rem;
+}
+
+.slogan-container .slogan-box .frame {
+  position: absolute;
+  width: 35px;
+}
+
+.slogan-container .slogan-box .right-frame {
+  top: -20px;
+  left: 10px;
+}
+
+.slogan-container .slogan-box .left-frame {
+  bottom: -10px;
+  right: 10px;
+}
+/* =============projects styles================ */
+.projects-container {
+  width: 70%;
+  margin: 0 auto;
+
+  margin-top: 7rem;
+}
+.projects-container .project-title-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.projects-container .project-title-box .project-title {
+  display: flex;
+  font-size: 2rem;
+  font-weight: 400;
+  position: relative;
+}
+/* purple line */
+.projects-container .project-title-box .project-title::after {
+  content: "";
+  background-color: #c778dd;
+  width: 512px;
+  height: 1px;
+  position: absolute;
+  left: 12rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.projects-container .project-title-box .project-title .title-hilight {
+  color: #c778dd;
+}
+.projects-container .project-title-box .projects-link {
+  color: white;
+transition: color .3s;
+}
+.projects-container .project-title-box .projects-link:hover{
+  color: #c778dd;
+}
+/*===================== project list styles================== */
+.project-container{
+  display: flex;
+width: 70%;
+margin: 0 auto;
+gap: 1rem;
+
+}
+.project-list{
+
+
+}
+.project-list .project-card{
+  border: 1px solid #abb2bf;
+   height: 100%;
+}
+.project-list .project-card .project-img{
+width: 100%;
+display: block;
+
+}
+.project-list .project-card .project-technologies{
+ 
+  border-block:1px solid #abb2bf ;
+  color: #abb2bf;
+  padding: 0.5rem;
+}
+.project-list .project-card .projects-info-box{
+  padding: 1rem;
+}
+.project-list .project-card .projects-info-box .project-action{
+  display: flex;
+  gap: 1rem;
+}
+
+.project-list .project-card .projects-info-box .project-name{}
+.project-list .project-card .projects-info-box .project-text{
+margin: 1rem 0;
+color: #abb2bf;
+}
+.project-list .project-card .projects-info-box .project-link{
+  border: 1px solid #abb2bf;
+  padding: 0.3rem 1rem;
+  color: #abb2bf;
+  transition: all .3s;
+}
+.project-list .project-card .projects-info-box .project-link:hover{
+  background-color: hsl(219, 14%, 71%,20%);
+}
+.project-list .project-card .projects-info-box .project-live{
+  border-color: #c778dd;
+  color: white;
+ 
+}
+.project-list .project-card .projects-info-box .project-live:hover{
+background-color: hsl(287, 60%, 67%,20%);
 
 }
