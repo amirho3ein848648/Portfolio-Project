@@ -182,29 +182,87 @@
   left: 9rem;
 }
 /* skills list style */
-.skills-list-wrapper{
+.skills-list-wrapper {
   display: flex;
-gap: 1rem;
- width: 70%;
+  gap: 1rem;
+  width: 70%;
   margin: 0 auto;
-
 }
 .skills-colum {
   width: 100%;
 }
 .skills-colum .skills-box {
-border: 1px solid #abb2bf;
-margin-bottom:1rem ;
-
+  border: 1px solid #abb2bf;
+  margin-bottom: 1rem;
 }
 .skills-colum .skills-box .box-header {
-border-bottom:1px solid #abb2bf;
-padding: 0.5rem;
+  border-bottom: 1px solid #abb2bf;
+  padding: 0.5rem;
 }
 .skills-colum .skills-box .box-content {
-color: #abb2bf;
-display: flex;
-gap: 1rem;
-flex-wrap: wrap;
-padding: 0.5rem;
+  color: #abb2bf;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.5rem;
+}
+/* ================About me styles================= */
+.about-container {
+}
+.about-container .about-wrapper {
+  width: 70%;
+  margin: 3rem auto;
+position: relative;
+  display: flex;
+  justify-content: space-between;
+}
+.about-container .about-wrapper .left-section {
+  width: 50%;
+}
+.about-container .about-wrapper .left-section .about-link {
+  border: 1px solid #c778dd;
+  display: inline-block;
+  margin: 1rem 0;
+  padding: 0.5rem;
+  transition: all .3s;
+}
+.about-container .about-wrapper .left-section .about-link:hover{
+  background-color: hsl(287, 60%, 67%,20%);
+}
+.about-container .about-wrapper .right-section {
+}
+.about-container .about-wrapper .left-section .about-discribtion {
+  color: #abb2bf;
+}
+/* shapes */
+.about-container .about-wrapper .right-section .shape-about {
+position: absolute;
+bottom: 0;
+right: 25%;
+width: 9rem;
+}
+.about-container .about-wrapper .right-section .dots-shape-1 {
+position: absolute;
+top: 10%;
+right: 35%;
+
+
+}
+.about-container .about-wrapper .right-section .dots-shape-2 {
+  position: absolute;
+bottom: 30%;
+right: 15%;
+
+
+}
+.about-container .about-wrapper .right-section .small-square {
+  position: absolute;
+  bottom: 5%;
+  right: 5%;
+}
+.about-container .about-wrapper .right-section .big-square {
+  position: absolute;
+right: 5%;
+
+
 }

@@ -16,6 +16,10 @@
   font-weight: 400;
   position: relative;
 }
+/* making # purple */
+.container .title-box .title .title-hilight{
+  color: #c778dd;
+}
 /* purple line */
 .container .title-box .title::after {
   content: "";
