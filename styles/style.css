@@ -10,6 +10,7 @@
 .main-header .logo-wrapper {
   display: flex;
   gap: 6px;
+  align-items: center;
 }
 .main-header .nav-list {
   display: flex;
@@ -212,7 +213,7 @@
 .about-container .about-wrapper {
   width: 70%;
   margin: 3rem auto;
-position: relative;
+  position: relative;
   display: flex;
   justify-content: space-between;
 }
@@ -224,10 +225,10 @@ position: relative;
   display: inline-block;
   margin: 1rem 0;
   padding: 0.5rem;
-  transition: all .3s;
+  transition: all 0.3s;
 }
-.about-container .about-wrapper .left-section .about-link:hover{
-  background-color: hsl(287, 60%, 67%,20%);
+.about-container .about-wrapper .left-section .about-link:hover {
+  background-color: hsl(287, 60%, 67%, 20%);
 }
 .about-container .about-wrapper .right-section {
 }
@@ -236,24 +237,20 @@ position: relative;
 }
 /* shapes */
 .about-container .about-wrapper .right-section .shape-about {
-position: absolute;
-bottom: 0;
-right: 25%;
-width: 9rem;
+  position: absolute;
+  bottom: 0;
+  right: 25%;
+  width: 9rem;
 }
 .about-container .about-wrapper .right-section .dots-shape-1 {
-position: absolute;
-top: 10%;
-right: 35%;
-
-
+  position: absolute;
+  top: 10%;
+  right: 35%;
 }
 .about-container .about-wrapper .right-section .dots-shape-2 {
   position: absolute;
-bottom: 30%;
-right: 15%;
-
-
+  bottom: 30%;
+  right: 15%;
 }
 .about-container .about-wrapper .right-section .small-square {
   position: absolute;
@@ -262,60 +259,66 @@ right: 15%;
 }
 .about-container .about-wrapper .right-section .big-square {
   position: absolute;
-right: 5%;
-
-
+  right: 5%;
 }
 /* ================contact styles============= */
-.contact-container .container  .title-box .title::after{
-width: 250px;
+.contact-container .container .title-box .title::after {
+  width: 250px;
 }
 .contact-container {
   width: 70%;
   margin: 0 auto;
   margin-top: 3rem;
 }
-.contact-container .contact-wrapper{
-display: flex;
-  
+.contact-container .contact-wrapper {
+  display: flex;
 }
-.contact-container .contact-wrapper .right-section{
+.contact-container .contact-wrapper .right-section {
   text-align: right;
   align-self: flex-end;
 }
-.contact-container .contact-section{
+.contact-container .contact-section {
   width: 50%;
- 
 }
-.contact-container .contact-wrapper .contact-description{
+.contact-container .contact-wrapper .contact-description {
   color: #abb2bf;
 }
-.contact-container .message-box{
-border: 1px solid #abb2bf;
-display: inline-block;
-padding: 1rem;
-text-align: left;
-
+.contact-container .message-box {
+  border: 1px solid #abb2bf;
+  display: inline-block;
+  padding: 1rem;
+  text-align: left;
 }
-.contact-container .message-box .social-list{
-display: flex;
-flex-direction: column;
-gap: 0.7rem;
-
+.contact-container .message-box .social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
 }
-.contact-container .message-box .message-header{
-  
+.contact-container .message-box .message-header {
   margin-bottom: 1rem;
 }
-.contact-container .message-box .social-link{
+.contact-container .message-box .social-link {
   color: #abb2bf;
-transition: all .3s;
-
-  
+  transition: all 0.3s;
 }
-.contact-container .message-box .social-link:hover{
-color: white;
-
-
+.contact-container .message-box .social-link:hover {
+  color: white;
+}
+/* ================footer styles====================== */
+.main-footer {
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 1.7rem;
+}
+.main-footer .logo-wrapper {
+display: flex;
+gap: 6px;
+margin-bottom: 1rem;
+align-items: center;
+}
+.main-footer .copy-right-text {
+text-align: center;
+color: #abb2bf;
+margin-top: 3rem;
 
 }
