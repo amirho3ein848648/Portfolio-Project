@@ -266,3 +266,56 @@ right: 5%;
 
 
 }
+/* ================contact styles============= */
+.contact-container .container  .title-box .title::after{
+width: 250px;
+}
+.contact-container {
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 3rem;
+}
+.contact-container .contact-wrapper{
+display: flex;
+  
+}
+.contact-container .contact-wrapper .right-section{
+  text-align: right;
+  align-self: flex-end;
+}
+.contact-container .contact-section{
+  width: 50%;
+ 
+}
+.contact-container .contact-wrapper .contact-description{
+  color: #abb2bf;
+}
+.contact-container .message-box{
+border: 1px solid #abb2bf;
+display: inline-block;
+padding: 1rem;
+text-align: left;
+
+}
+.contact-container .message-box .social-list{
+display: flex;
+flex-direction: column;
+gap: 0.7rem;
+
+}
+.contact-container .message-box .message-header{
+  
+  margin-bottom: 1rem;
+}
+.contact-container .message-box .social-link{
+  color: #abb2bf;
+transition: all .3s;
+
+  
+}
+.contact-container .message-box .social-link:hover{
+color: white;
+
+
+
+}
