@@ -1,0 +1,133 @@
+/*===================== project list styles================== */
+.main-projects-container{
+margin-top: 14rem;
+}
+.project-container {
+  position: relative;
+  display: flex;
+  width: 70%;
+  margin: 2rem auto;
+  gap: 1rem;
+}
+.project-list .project-card {
+  border: 1px solid #abb2bf;
+  height: 100%;
+}
+.project-list .project-card .project-img {
+  width: 100%;
+  display: block;
+}
+.project-list .project-card .project-technologies {
+  border-block: 1px solid #abb2bf;
+  color: #abb2bf;
+  padding: 0.5rem;
+}
+.project-list .project-card .projects-info-box {
+  padding: 1rem;
+}
+.project-list .project-card .projects-info-box .project-action {
+  display: flex;
+  gap: 1rem;
+}
+.project-list .project-card .projects-info-box .project-text {
+  margin: 1rem 0;
+  color: #abb2bf;
+}
+.project-list .project-card .projects-info-box .project-link {
+  border: 1px solid #abb2bf;
+  padding: 0.3rem 1rem;
+  color: #abb2bf;
+  transition: all 0.3s;
+}
+.project-list .project-card .projects-info-box .project-link:hover {
+  background-color: hsl(219, 14%, 71%, 20%);
+}
+.project-list .project-card .projects-info-box .project-live {
+  border-color: #c778dd;
+  color: white;
+}
+.project-list .project-card .projects-info-box .project-live:hover {
+  background-color: hsl(287, 60%, 67%, 20%);
+}
+/* project shapes */
+.project-container .projects-shape-1 {
+  position: absolute;
+  left: -22%;
+  bottom: -30%;
+  
+}
+.project-container .projects-shape-2 {
+  position: absolute;
+  right: -21.5%;
+  bottom: 30%;
+}
+/* ================other project styles=================== */
+#container{
+   margin-top: 9rem;
+
+}
+#title-box{
+    
+      width: 70%;
+  margin: 0 auto;
+margin-bottom: 2rem;
+}
+#title-box .title-hilight{
+    color: #c778dd;
+}
+.title{
+    font-size: 2rem;
+    font-weight: 400;
+}
+.mini-project-list-wrapper{
+  display: flex;
+  gap: 1rem;
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 5rem;
+}
+.mini-project-colum{
+    
+  width: 100%;
+}
+.mini-project-list-wrapper .mini-project-colum .mini-project-box{
+  border: 1px solid #abb2bf;
+  margin-bottom: 1rem;
+}
+.mini-project-colum .mini-project-box .box-header{
+    color: #abb2bf;
+  border-bottom: 1px solid hsl(219, 14%, 71%);
+  padding: 0.5rem;
+}
+.mini-project-colum .mini-project-box .box-content{
+  color: #abb2bf;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem;
+}
+.mini-box-header{
+    color: white;
+    font-size: 2rem;
+    margin-block: 0.5rem;
+}
+.box-link{
+    padding: 0.4rem 1rem;
+    border: 1px solid #c778dd;
+    transition: all .3s;
+    margin-block: 0.5rem;
+}
+.box-link:hover{
+background-color: hsl(287, 60%, 67%,20%);
+
+
+}
+/* ====================footer styles================= */
+.main-footer{
+    width: 100%;
+    padding:0 15% ;
+border-top:1px solid #abb2bf;
+
+
+
+}

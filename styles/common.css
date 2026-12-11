@@ -31,3 +31,87 @@ margin-bottom: 2rem;
   top: 50%;
   transform: translateY(-50%);
 }
+/* =================header styles============ */
+.main-header {
+  top: 0;
+  padding: 30px 15%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  background-color: #282c33;
+  width: 100%;
+  z-index: 666;
+}
+.main-header .logo-wrapper {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.main-header .nav-list {
+  display: flex;
+  gap: 1rem;
+  padding: 0 0.5rem;
+}
+.main-header .nav-list .nav-link {
+  color: #abb2bf;
+  padding: 0 0.5rem;
+  transition: all 0.3s;
+}
+/* making home white */
+.main-header .nav-list .nav-link.active {
+  color: white;
+}
+/* hover effect */
+.main-header .nav-list .nav-link:hover {
+  color: white;
+}
+/* making # purple */
+.main-header .nav-list .nav-link .sharp-sign {
+  color: #c778dd;
+}
+/* ==============fixed social icons============== */
+.social-container {
+  position: fixed;
+  z-index: 999;
+  left: 30px;
+  top: 0;
+}
+.social-container .social-line {
+  background: #abb2bf;
+  height: 150px;
+  width: 1px;
+  margin: 0 auto;
+  margin-bottom: 10px;
+}
+.social-container .social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.social-container .social-list .social-link {
+  color: #abb2bf;
+  transition: color 0.3s;
+}
+.social-container .social-list .social-link:hover {
+  color: white;
+}
+/* ================footer styles====================== */
+.main-footer {
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 1.7rem;
+}
+.main-footer .logo-wrapper {
+  margin-top: 3rem;
+  display: inline-flex;
+  gap: 6px;
+  margin-bottom: 1rem;
+  align-items: center;
+  
+}
+.main-footer .copy-right-text {
+  text-align: center;
+  color: #abb2bf;
+  margin-top: 3rem;
+}

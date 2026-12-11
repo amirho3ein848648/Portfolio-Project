@@ -10,6 +10,10 @@ a{
 li{
     list-style: none;
 }
+html,
+body{
+    overflow-x: clip;
+}
 body{
     font-family: FiraCode , sans-serif;
     background: #282C33;
