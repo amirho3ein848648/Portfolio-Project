@@ -1,0 +1,90 @@
+/* title styles */
+.container .title-box .title::after {
+  display: none;
+}
+/* ===========contact me styles=========== */
+.contact-container {
+}
+.contact-container .contact-wrapper {
+  margin-top: 10rem;
+}
+/* ====================form styles=================== */
+.form-container {
+  width: 100%;
+  padding: 0 15%;
+  position: relative;
+}
+.form-container .name-email {
+  display: flex;
+  width: 50%;
+  gap: 10px;
+}
+.form-container .name-email .form-name {
+  border: 1px solid #abb2bf;
+  background-color: #282c33;
+  color: #abb2bf;
+  width: 50%;
+  height: 2.1rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 1.1rem;
+}
+.form-container .name-email .form-email {
+  border: 1px solid #abb2bf;
+  background-color: #282c33;
+  color: #abb2bf;
+  width: 50%;
+  height: 2.1rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 1.1rem;
+}
+.form-container .title-message-btn {
+  display: flex;
+  flex-direction: column;
+  margin: 0.8rem 0;
+}
+
+.form-container .form-input-title {
+  border: 1px solid #abb2bf;
+  background-color: #282c33;
+  color: #abb2bf;
+  width: 50%;
+
+  height: 2.1rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 1.1rem;
+}
+.form-container .form-message {
+  border: 1px solid #abb2bf;
+  background-color: #282c33;
+  color: #abb2bf;
+  margin: 0.8rem 0;
+  padding: 0.3rem 0.4rem;
+  resize: none;
+  width: 50%;
+  height: 9rem;
+  font-size: 1.3rem;
+}
+.form-container .title-message-btn .form-btn {
+  width: 6%;
+  height: 2.3rem;
+  padding: 0.5rem 0.6rem;
+  background-color: #282c33;
+  color: #ffffff;
+  border: 1px solid #c778dd;
+  font-size: 1rem;
+  transition: all 0.3s;
+  &:hover {
+    background-color: hsl(287, 60%, 67%, 20%);
+  }
+}
+/* ==============footer styles============ */
+.main-footer {
+  margin-top: 6rem;
+}
+/* shapes */
+.form-container .form-shape{
+position: absolute;
+right: 0;
+top: 7%;
+
+}

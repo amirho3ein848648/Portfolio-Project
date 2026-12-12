@@ -249,9 +249,7 @@
 }
 .contact-container {
   padding: 0 15%;
-  margin-top: 3rem;
-  border-bottom: 1px solid #abb2bf;
-  height: 40vh;
+  margin: 5rem 0;
   position: relative;
 }
 .contact-container .contact-wrapper {

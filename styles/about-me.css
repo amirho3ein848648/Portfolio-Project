@@ -2,83 +2,66 @@
 .container #title-box .title::after {
   display: none;
 }
-.container #title-box{
-    margin-bottom:10rem ;
+.container #title-box {
+  margin-bottom: 10rem;
 }
-.container .title-skill::after{
-    display: none;
+.container .title-skill::after {
+  display: none;
 }
 /* =========about me styles============= */
-.about-container{
-    margin-bottom: 13.2rem;
+.about-container {
+  margin-bottom: 13.2rem;
 }
 /* ==================skills style =========== */
 /* shape */
-.skills-container{
-    position: relative;
+.skills-container {
+  position: relative;
 }
-.skills-container .skill-shape-dots{
-    position: absolute;
+.skills-container .skill-shape-dots {
+  position: absolute;
   top: 20%;
-    right: 0;
-
+  right: 0;
 }
-
 /* =============fun facts styles ============= */
-.fact-container{
-   
-position: relative;
+.fact-container {
+  position: relative;
 }
 /* left section */
-.fact-container .fun-left-section{
-width: 60%;
+.fact-container .fun-left-section {
+  width: 60%;
 }
-.fact-container .fun-left-section .fact-text{
-border: 1px solid #ABB2BF;
-display: inline-block;
-padding: 0.4rem 0.8rem;
-margin: 0.4rem 0.3rem;
-color: #ABB2BF;
+.fact-container .fun-left-section .fact-text {
+  border: 1px solid #abb2bf;
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  margin: 0.4rem 0.3rem;
+  color: #abb2bf;
 }
-.fact-container .fun-left-section .fact-text .fact-highlite{
-    color: white;
+.fact-container .fun-left-section .fact-text .fact-highlite {
+  color: white;
 }
-.fact-container .fact-wrapper{
-width: 70%;
-margin: 0 auto;
-    display: flex;
-justify-content: space-between;
-
-
-
-
+.fact-container .fact-wrapper {
+  width: 70%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
 }
 /* right section */
-.fact-container .fun-right-section .shape-dots{
-    position: absolute;
-right: 35%;
-
-
+.fact-container .fun-right-section .shape-dots {
+  position: absolute;
+  right: 35%;
 }
-.fact-container .fun-right-section .Purple-shape{
-        position: absolute;
-right: 27%;
-bottom: -7%;
+.fact-container .fun-right-section .Purple-shape {
+  position: absolute;
+  right: 27%;
+  bottom: -7%;
 }
-.fact-container .fun-right-section .shape-big-dots{
-    position: absolute;
-    right: 0;
-    bottom: -45%;
+.fact-container .fun-right-section .shape-big-dots {
+  position: absolute;
+  right: 0;
+  bottom: -45%;
 }
-.fact-container .fun-right-section .shape-very-big-square{
-position: absolute;
-left: 0;
-}
-/* ===============footer styles============ */
-.main-footer{
-    margin-top: 10rem;
-    width: 100%;
-border-top:1px solid #ABB2BF;
-padding: 0 15%;
-
+.fact-container .fun-right-section .shape-very-big-square {
+  position: absolute;
+  left: 0;
 }
