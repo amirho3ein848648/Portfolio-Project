@@ -124,9 +124,6 @@
   display: flex;
   gap: 1rem;
 }
-
-.project-list .project-card .projects-info-box .project-name {
-}
 .project-list .project-card .projects-info-box .project-text {
   margin: 1rem 0;
   color: #abb2bf;
@@ -146,6 +143,12 @@
 }
 .project-list .project-card .projects-info-box .project-live:hover {
   background-color: hsl(287, 60%, 67%, 20%);
+}
+.projects-link{
+  transition: color .3s;
+}
+.projects-link:hover{
+  color: #c778dd;
 }
 /* project shapes */
 .project-container .projects-shape-1 {
@@ -190,8 +193,6 @@
   padding: 0.5rem;
 }
 /* ================About me styles================= */
-.about-container {
-}
 .about-container .about-wrapper {
   width: 70%;
   margin: 3rem auto;

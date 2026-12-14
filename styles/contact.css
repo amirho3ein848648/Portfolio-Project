@@ -27,6 +27,7 @@
   height: 2.1rem;
   padding: 0.3rem 0.4rem;
   font-size: 1.1rem;
+    outline: none;
 }
 .form-container .name-email .form-email {
   border: 1px solid #abb2bf;
@@ -35,12 +36,14 @@
   width: 50%;
   height: 2.1rem;
   padding: 0.3rem 0.4rem;
+    outline: none;
   font-size: 1.1rem;
 }
 .form-container .title-message-btn {
   display: flex;
   flex-direction: column;
   margin: 0.8rem 0;
+
 }
 
 .form-container .form-input-title {
@@ -48,7 +51,7 @@
   background-color: #282c33;
   color: #abb2bf;
   width: 50%;
-
+  outline: none;
   height: 2.1rem;
   padding: 0.3rem 0.4rem;
   font-size: 1.1rem;
@@ -63,6 +66,7 @@
   width: 50%;
   height: 9rem;
   font-size: 1.3rem;
+  outline: none;
 }
 .form-container .title-message-btn .form-btn {
   width: 6%;
