@@ -1,29 +1,37 @@
-*{
-margin: 0;
-padding: 0;
-box-sizing: border-box;
+html {
+  scrollbar-color: #c778dd #2a2e36;
 }
-a{
-    text-decoration: none;
-    color: white;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-li{
-    list-style: none;
+:root {
+  --primary-color: #c778dd;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+li {
+  list-style: none;
 }
 html,
-body{
-    overflow-x: clip;
+body {
+  overflow-x: clip;
 }
-body{
-    font-family: FiraCode , sans-serif;
-    background: #282C33;
-    color: white;
+body {
+  font-family: FiraCode, sans-serif;
+  background: #282c33;
+  color: white;
 }
-button,input,select,textarea{
-    font-family: FiraCode ,sans-serif;
+button,
+input,
+select,
+textarea {
+  font-family: FiraCode, sans-serif;
 }
 @font-face {
-    font-family: FiraCode;
-    src: url("../assets/fonts/FiraCode-Medium.ttf");
- 
+  font-family: FiraCode;
+  src: url("../assets/fonts/FiraCode-Medium.ttf");
 }
