@@ -1,24 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact</title>
-        <link rel="icon" href="../assets/images/Logo-icon.png">
+    <link rel="icon" href="../assets/images/Logo-icon.png" />
 
-        <link
+    <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
       integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
       crossorigin="anonymous"
-      referrerpolicy="no-referrer"/>
-    <link rel="stylesheet" href="../styles/common.css">
-    <link rel="stylesheet" href="../styles/contact.css">
-    <link rel="stylesheet" href="../styles/reset.css">
-    <link rel="stylesheet" href="../styles/style.css">
-</head>
-<body>
-        <!-- ============= Header=========== -->
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../styles/common.css" />
+    <link rel="stylesheet" href="../styles/contact.css" />
+    <link rel="stylesheet" href="../styles/reset.css" />
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+  </head>
+  <body>
+    <!-- ============= Header=========== -->
     <header class="main-header">
       <!-- --------logo------------- -->
       <a href="/" class="logo-wrapper">
@@ -50,6 +52,36 @@
           </li>
         </ul>
       </nav>
+      <!------------------------------- hamburger-menu -->
+      <div class="hamburger-menu">
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle"><i class="fa-solid fa-bars"></i> </label>
+
+        <div class="hambuger-items">
+          <ul class="hamburger-list">
+            <li class="hamburger-box">
+              <a href="../index.html" class="hamburger-link"
+                ><i class="fa fa-home"></i> Home</a
+              >
+            </li>
+            <li class="hamburger-box">
+              <a href="./projects.html" class="hamburger-link"
+                ><i class="fa-solid fa-briefcase"></i> Works</a
+              >
+            </li>
+            <li class="hamburger-box">
+              <a href="./about-me.html" class="hamburger-link"
+                ><i class="fa-solid fa-user"></i> About-me</a
+              >
+            </li>
+            <li class="hamburger-box active">
+              <a href="./contact.html" class="hamburger-link"
+                ><i class="fa-solid fa-envelope"></i> Contacts</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
     </header>
     <!-- -------fixed social  icons -->
     <div class="social-container">
@@ -157,27 +189,48 @@
       />
     </div>
     <!-- form title -->
-         <div class="container">
+    <div class="container">
       <!-- title -->
       <div class="title-box">
-        <h3 class="title"><span class="title-hilight">#</span>Message me here</h3>
+        <h3 class="title">
+          <span class="title-hilight">#</span>Message me here
+        </h3>
       </div>
     </div>
     <!-- -----------------Form-------------- -->
-     <form action="#" class="form-container">
-        <div class="name-email">
-            <input type="text" placeholder="Name" name="name" class="form-name">
-            <input type="email" name="email" placeholder="Email" class="form-email">
-        </div>
-        <div class="title-message-btn">
-        <input type="text" name="title" placeholder="Title" class="form-input-title" >
-        
-        <textarea name="message" id="#" class="form-message"  placeholder="Message"></textarea>
-       
+    <form action="#" class="form-container">
+      <div class="name-email">
+        <input type="text" placeholder="Name" name="name" class="form-name" />
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          class="form-email"
+        />
+      </div>
+      <div class="title-message-btn">
+        <input
+          type="text"
+          name="title"
+          placeholder="Title"
+          class="form-input-title"
+        />
+
+        <textarea
+          name="message"
+          id="#"
+          class="form-message"
+          placeholder="Message"
+        ></textarea>
+
         <button type="submit" class="form-btn">Send</button>
-        </div>
-        <!-- shape -->
-<img src="../assets/images/Rectangle 25-verybig-square.png" alt="shape" class="form-shape">
+      </div>
+      <!-- shape -->
+      <img
+        src="../assets/images/Rectangle 25-verybig-square.png"
+        alt="shape"
+        class="form-shape"
+      />
     </form>
     <!-- ------------------------------footer-------------------- -->
     <footer class="main-footer">
@@ -191,6 +244,5 @@
         <a href="https://t.me/Amirho3ien_BK" target="_blank">Amirho3ien</a>
       </p>
     </footer>
-
-</body>
+  </body>
 </html>

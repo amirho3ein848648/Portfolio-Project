@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About-me</title>
-        <link rel="icon" href="../assets/images/Logo-icon.png">
+    <link rel="icon" href="../assets/images/Logo-icon.png" />
 
     <link
       rel="stylesheet"
@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="../styles/reset.css" />
     <link rel="stylesheet" href="../styles/common.css" />
     <link rel="stylesheet" href="../styles/about-me.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
   </head>
   <body>
     <!-- ============= Header=========== -->
@@ -51,6 +52,36 @@
           </li>
         </ul>
       </nav>
+      <!------------------------------- hamburger-menu -->
+      <div class="hamburger-menu">
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle"><i class="fa-solid fa-bars"></i> </label>
+
+        <div class="hambuger-items">
+          <ul class="hamburger-list">
+            <li class="hamburger-box">
+              <a href="../index.html" class="hamburger-link"
+                ><i class="fa fa-home"></i> Home</a
+              >
+            </li>
+            <li class="hamburger-box">
+              <a href="./projects.html" class="hamburger-link"
+                ><i class="fa-solid fa-briefcase"></i> Works</a
+              >
+            </li>
+            <li class="hamburger-box active">
+              <a href="./pages/about-me.html" class="hamburger-link"
+                ><i class="fa-solid fa-user"></i> About-me</a
+              >
+            </li>
+            <li class="hamburger-box">
+              <a href="./contact.html" class="hamburger-link"
+                ><i class="fa-solid fa-envelope"></i> Contacts</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
     </header>
     <!-- ------------------------------fixed social  icons--------------------- -->
     <div class="social-container">
@@ -142,7 +173,7 @@
           />
         </section>
       </div>
-   </div>
+    </div>
     <!-- ---------------------------------skills------------------------- -->
     <div class="skills-container">
       <div class="container">
@@ -209,9 +240,13 @@
         </section>
       </div>
       <!-- shape -->
-       <img src="../assets/images/Frame 36.png" alt="shape" class="skill-shape-dots">
+      <img
+        src="../assets/images/Frame 36.png"
+        alt="shape"
+        class="skill-shape-dots"
+      />
     </div>
-    
+
     <!-- -------------------my fun fact--------------- -->
     <div class="fact-container">
       <div class="container">
@@ -223,23 +258,49 @@
         </div>
       </div>
       <div class="fact-wrapper">
-      <!-- left section -->
-      <section class="fun-left-section">
-        <p class="fact-text">I love <span class="fact-highlite">motorcycle</span> more than car</p>
-        <p class="fact-text">Fall is my favourite season</p>
-        <p class="fact-text">I love food and I <span class="fact-highlite">eat a lot</span>, but I'm <span class="fact-highlite">still thin</span></p>
-        <p class="fact-text">I hate TV</p>
-        <p class="fact-text"><span class="fact-highlite">Sleeping</span> is the best part of my day</p>
-        <p class="fact-text">I have alot of <span class="fact-highlite">fun</span> in school</p>
-        <p class="fact-text">I prefer coding instead of gaming</p>
-      </section>
-      <!-- right section -->
-      <section class="fun-right-section">
-<img src="../assets/images/Frame 37-manydots.png" alt="shape" class="shape-dots">
-<img src="../assets/images/banner shape.png" alt="shape" class="Purple-shape">
-<img src="../assets/images/Frame 31-bigdots-rightside.png" alt="shape" class="shape-big-dots">
-<img src="../assets/images/Rectangle-verybig-square-leftside 25.png" alt="shape" class="shape-very-big-square">
-      </section>
+        <!-- left section -->
+        <section class="fun-left-section">
+          <p class="fact-text">
+            I love <span class="fact-highlite">motorcycle</span> more than car
+          </p>
+          <p class="fact-text">Fall is my favourite season</p>
+          <p class="fact-text">
+            I love food and I <span class="fact-highlite">eat a lot</span>, but
+            I'm <span class="fact-highlite">still thin</span>
+          </p>
+          <p class="fact-text">I hate TV</p>
+          <p class="fact-text">
+            <span class="fact-highlite">Sleeping</span> is the best part of my
+            day
+          </p>
+          <p class="fact-text">
+            I have alot of <span class="fact-highlite">fun</span> in school
+          </p>
+          <p class="fact-text">I prefer coding instead of gaming</p>
+        </section>
+        <!-- right section -->
+        <section class="fun-right-section">
+          <img
+            src="../assets/images/Frame 37-manydots.png"
+            alt="shape"
+            class="shape-dots"
+          />
+          <img
+            src="../assets/images/banner shape.png"
+            alt="shape"
+            class="Purple-shape"
+          />
+          <img
+            src="../assets/images/Frame 31-bigdots-rightside.png"
+            alt="shape"
+            class="shape-big-dots"
+          />
+          <img
+            src="../assets/images/Rectangle-verybig-square-leftside 25.png"
+            alt="shape"
+            class="shape-very-big-square"
+          />
+        </section>
       </div>
     </div>
     <!-- ------------------------------footer-------------------- -->

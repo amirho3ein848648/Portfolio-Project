@@ -27,7 +27,7 @@
   height: 2.1rem;
   padding: 0.3rem 0.4rem;
   font-size: 1.1rem;
-    outline: none;
+  outline: none;
 }
 .form-container .name-email .form-email {
   border: 1px solid #abb2bf;
@@ -36,14 +36,13 @@
   width: 50%;
   height: 2.1rem;
   padding: 0.3rem 0.4rem;
-    outline: none;
+  outline: none;
   font-size: 1.1rem;
 }
 .form-container .title-message-btn {
   display: flex;
   flex-direction: column;
   margin: 0.8rem 0;
-
 }
 
 .form-container .form-input-title {
@@ -86,9 +85,8 @@
   margin-top: 6rem;
 }
 /* shapes */
-.form-container .form-shape{
-position: absolute;
-right: 0;
-top: 7%;
-
+.form-container .form-shape {
+  position: absolute;
+  right: 0;
+  top: 7%;
 }

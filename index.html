@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio Project</title>
-    <link rel="icon" href="./assets/images/Logo-icon.png">
+    <link rel="icon" href="./assets/images/Logo-icon.png" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
@@ -15,16 +15,15 @@
     <link rel="stylesheet" href="./styles/common.css" />
     <link rel="stylesheet" href="./styles/reset.css" />
     <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/responsive.css" />
   </head>
   <body>
     <!-- ============= Header=========== -->
     <header class="main-header">
       <!-- --------logo------------- -->
       <a href="/" class="logo-wrapper">
-        
         <img src="./assets/images/Logo-icon.png" alt="logo icon" />
         <h3>Amirho3ien</h3>
-        
       </a>
       <!-- --navigation list--- -->
       <nav>
@@ -40,7 +39,7 @@
             >
           </li>
           <li>
-            <a href="./pages/about-me.html" class="nav-link" 
+            <a href="./pages/about-me.html" class="nav-link"
               ><span class="sharp-sign">#</span>About-me</a
             >
           </li>
@@ -51,6 +50,36 @@
           </li>
         </ul>
       </nav>
+      <!------------------------------- hamburger-menu -->
+      <div class="hamburger-menu">
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle"><i class="fa-solid fa-bars"></i> </label>
+
+        <div class="hambuger-items">
+          <ul class="hamburger-list">
+            <li class="hamburger-box active">
+              <a href="#" class="hamburger-link"
+                ><i class="fa fa-home"></i> Home</a
+              >
+            </li>
+            <li class="hamburger-box">
+              <a href="./pages/projects.html  " class="hamburger-link"
+                ><i class="fa-solid fa-briefcase"></i> Works</a
+              >
+            </li>
+            <li class="hamburger-box">
+              <a href="./pages/about-me.html" class="hamburger-link"
+                ><i class="fa-solid fa-user"></i> About-me</a
+              >
+            </li>
+            <li class="hamburger-box">
+              <a href="./pages/contact.html" class="hamburger-link"
+                ><i class="fa-solid fa-envelope"></i> Contacts</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
     </header>
     <!-- -------fixed social  icons -->
     <div class="social-container">
@@ -124,11 +153,6 @@
           class="frame right-frame"
         />
       </div>
-      <img
-        src="./assets/images/Rectangle 24-big-square.png"
-        alt="square shape"
-        class="slogan-shape"
-      />
     </div>
     <!-- -------------------projects section----------------------- -->
     <div class="container">
@@ -157,9 +181,14 @@
             <h2 class="project-name">Cafe terisa</h2>
             <p class="project-text">Something yummy</p>
             <!--links  -->
-            <div class="project-action"></div>
-            <a href="https://cafe-terisa.vercel.app/" class="project-link project-live">Live <~></a>
-            <a href="#" class="project-link">Cached >=</a>
+            <div class="project-action">
+              <a
+                href="https://cafe-terisa.vercel.app/"
+                class="project-link project-live"
+                >Live <~></a
+              >
+              <a href="#" class="project-link project-link-cached">Cached >=</a>
+            </div>
           </div>
         </section>
       </div>
@@ -181,8 +210,13 @@
             <h2 class="project-name">Modern navbar</h2>
             <p class="project-text">Special & Modern</p>
             <!--links  -->
-            <div class="project-action"></div>
-            <a href="https://modern-navbar-eight.vercel.app/" class="project-link project-live">Live <~></a>
+            <div class="project-action">
+              <a
+                href="https://modern-navbar-eight.vercel.app/"
+                class="project-link project-live"
+                >Live <~></a
+              >
+            </div>
           </div>
         </section>
       </div>
@@ -205,7 +239,11 @@
             <p class="project-text">feel rare & beautiful</p>
             <!--links  -->
             <div class="project-action">
-              <a href="https://glass-morphism-pi.vercel.app/" class="project-link project-live">Live <~></a>
+              <a
+                href="https://glass-morphism-pi.vercel.app/"
+                class="project-link project-live"
+                >Live <~></a
+              >
             </div>
           </div>
         </section>

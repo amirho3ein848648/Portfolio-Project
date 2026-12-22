@@ -6,7 +6,7 @@
   align-items: center;
   justify-content: space-between;
   position: fixed;
-  background-color:#282C33;
+  background-color: #282c33;
   width: 100%;
   z-index: 666;
 }
@@ -36,6 +36,10 @@
 /* making # purple */
 .main-header .nav-list .nav-link .sharp-sign {
   color: #c778dd;
+}
+/* hamburger menu */
+.hamburger-menu {
+  display: none;
 }
 /* ==============fixed social icons============== */
 .social-container {
@@ -67,11 +71,12 @@
 .container {
   width: 70%;
   margin: 0 auto;
-margin-top: 10rem;
-margin-bottom: 2rem;
+  margin-top: 10rem;
+  margin-bottom: 2rem;
 }
 .container .title-box {
   display: flex;
+
   justify-content: space-between;
   align-items: center;
 }
@@ -82,7 +87,7 @@ margin-bottom: 2rem;
   position: relative;
 }
 /* making # purple */
-.container .title-box .title .title-hilight{
+.container .title-box .title .title-hilight {
   color: #c778dd;
 }
 /* purple line */
@@ -98,10 +103,10 @@ margin-bottom: 2rem;
 }
 /* ================footer styles====================== */
 .main-footer {
-      margin-top: 10rem;
-    width: 100%;
-border-top:1px solid #ABB2BF;
-padding: 0 15%;
+  margin-top: 10rem;
+  width: 100%;
+  border-top: 1px solid #abb2bf;
+  padding: 0 15%;
   margin-bottom: 1.7rem;
 }
 .main-footer .logo-wrapper {
@@ -110,7 +115,6 @@ padding: 0 15%;
   gap: 6px;
   margin-bottom: 1rem;
   align-items: center;
-  
 }
 .main-footer .copy-right-text {
   text-align: center;

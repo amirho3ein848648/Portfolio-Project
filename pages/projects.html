@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="../styles/common.css">
     <link rel="stylesheet" href="../styles/projects.css" />
     <link rel="stylesheet" href="../styles/reset.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
   </head>
   <body>
     <!-- ============= Header=========== -->
@@ -49,6 +50,37 @@
           </li>
         </ul>
       </nav>
+            <!------------------------------- hamburger-menu -->
+      <div class="hamburger-menu">
+   <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle"><i class="fa-solid fa-bars"></i>
+        </label>
+     
+        <div class="hambuger-items">
+          <ul class="hamburger-list">
+            <li class="hamburger-box">
+              <a href="../index.html" class="hamburger-link"
+                ><i class="  	fa fa-home"></i> Home</a
+              >
+            </li>
+            <li class="hamburger-box active ">
+              <a href="./projects.html" class="hamburger-link"
+                ><i class="fa-solid fa-briefcase"></i> Works</a
+              >
+            </li>
+            <li class="hamburger-box ">
+              <a href="./about-me.html" class="hamburger-link"
+                ><i class="fa-solid fa-user"></i> About-me</a
+              >
+            </li>
+            <li class="hamburger-box ">
+              <a href="./contact.html" class="hamburger-link"
+                ><i class="fa-solid fa-envelope"></i>  Contacts</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
     </header>
     <!-- ------------------------------fixed social  icons--------------------- -->
     <div class="social-container">
@@ -109,9 +141,10 @@
             <h2 class="project-name">Cafe terisa</h2>
             <p class="project-text">Something yummy</p>
             <!--links  -->
-            <div class="project-action"></div>
-            <a href="https://cafe-terisa.vercel.app/" class="project-link project-live">Live <~></a>
-            <a href="#" class="project-link">Cached >=</a>
+            <div class="project-action">
+              <a href="https://cafe-terisa.vercel.app/" class="project-link project-live">Live <~></a>
+              <a href="#" class="project-link project-link-cached">Cached >=</a>
+            </div>
           </div>
         </section>
       </div>
@@ -133,8 +166,9 @@
             <h2 class="project-name">Modern navbar</h2>
             <p class="project-text">Special & Modern</p>
             <!--links  -->
-            <div class="project-action"></div>
-            <a href="https://modern-navbar-eight.vercel.app/" class="project-link project-live">Live <~></a>
+            <div class="project-action">
+              <a href="https://modern-navbar-eight.vercel.app/" class="project-link project-live">Live <~></a>
+            </div>
           </div>
         </section>
       </div>
@@ -224,6 +258,5 @@
         <a href="https://t.me/Amirho3ien_BK" target="_blank">Amirho3ien</a>
       </p>
     </footer>
-
   </body>
 </html>

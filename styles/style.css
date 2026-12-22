@@ -2,6 +2,7 @@
 .Amir-banner-container {
   position: relative;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   width: 70%;
@@ -65,23 +66,21 @@
 /* ======================slogan styles================ */
 .slogan-container {
   position: relative;
-  text-align: center;
+  width: 30%;
+  margin: 0px auto;
 }
 
 .slogan-container .slogan-box {
- position: relative;
+  position: relative;
   display: inline-block;
   border: 1px solid #abb2bf;
   padding: 1.5rem 2rem;
-   
-
+  text-align: center;
 }
-
 .slogan-container .slogan-box .frame {
   position: absolute;
   width: 35px;
 }
-
 .slogan-container .slogan-box .right-frame {
   top: -20px;
   left: 10px;
@@ -91,11 +90,6 @@
   bottom: -10px;
   right: 10px;
 }
-/* shapes */
-.slogan-container .slogan-shape{
-  position: absolute;
-  right: -1px;
-}
 /*===================== project list styles================== */
 .project-container {
   position: relative;
@@ -103,6 +97,10 @@
   width: 70%;
   margin: 2rem auto;
   gap: 1rem;
+}
+.project-list {
+  flex: 1 1 0;
+  min-width: 0;
 }
 .project-list .project-card {
   border: 1px solid #abb2bf;
@@ -144,10 +142,10 @@
 .project-list .project-card .projects-info-box .project-live:hover {
   background-color: hsl(287, 60%, 67%, 20%);
 }
-.projects-link{
-  transition: color .3s;
+.projects-link {
+  transition: color 0.3s;
 }
-.projects-link:hover{
+.projects-link:hover {
   color: #c778dd;
 }
 /* project shapes */
@@ -253,6 +251,7 @@
 }
 .contact-container .contact-wrapper {
   display: flex;
+  flex-wrap: wrap;
 }
 .contact-container .contact-wrapper .right-section {
   text-align: right;
@@ -286,8 +285,16 @@
   color: white;
 }
 /* shapes */
-.contact-container .contact-shape{
-position: absolute;
-left: 0;
-bottom: 30%;
+.contact-container .contact-shape {
+  position: absolute;
+  left: 0;
+  bottom: 30%;
+}
+@media screen and (max-width: 481px) {
+  .Amir-banner-container {
+    width: 90%;
+  }
+  .slogan-container {
+    width: 90%;
+  }
 }

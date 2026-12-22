@@ -1,6 +1,6 @@
 /*===================== project list styles================== */
-.main-projects-container{
-margin-top: 14rem;
+.main-projects-container {
+  margin-top: 14rem;
 }
 .project-container {
   position: relative;
@@ -8,6 +8,10 @@ margin-top: 14rem;
   width: 70%;
   margin: 2rem auto;
   gap: 1rem;
+}
+.project-list {
+  flex: 1 1 0;
+  min-width: 0;
 }
 .project-list .project-card {
   border: 1px solid #abb2bf;
@@ -54,7 +58,6 @@ margin-top: 14rem;
   position: absolute;
   left: -22%;
   bottom: -30%;
-  
 }
 .project-container .projects-shape-2 {
   position: absolute;
@@ -62,63 +65,58 @@ margin-top: 14rem;
   bottom: 30%;
 }
 /* ================other project styles=================== */
-#container{
-   margin-top: 9rem;
-
+#container {
+  margin-top: 9rem;
 }
-#title-box{
-    
-      width: 70%;
+#title-box {
+  width: 70%;
   margin: 0 auto;
-margin-bottom: 2rem;
+  margin-bottom: 2rem;
 }
-#title-box .title-hilight{
-    color: #c778dd;
+#title-box .title-hilight {
+  color: #c778dd;
 }
-.title{
-    font-size: 2rem;
-    font-weight: 400;
+.title {
+  font-size: 2rem;
+  font-weight: 400;
 }
-.mini-project-list-wrapper{
+.mini-project-list-wrapper {
   display: flex;
   gap: 1rem;
   width: 70%;
   margin: 0 auto;
   margin-bottom: 5rem;
 }
-.mini-project-colum{
-    
+.mini-project-colum {
   width: 100%;
 }
-.mini-project-list-wrapper .mini-project-colum .mini-project-box{
+.mini-project-list-wrapper .mini-project-colum .mini-project-box {
   border: 1px solid #abb2bf;
   margin-bottom: 1rem;
 }
-.mini-project-colum .mini-project-box .box-header{
-    color: #abb2bf;
+.mini-project-colum .mini-project-box .box-header {
+  color: #abb2bf;
   border-bottom: 1px solid hsl(219, 14%, 71%);
   padding: 0.5rem;
 }
-.mini-project-colum .mini-project-box .box-content{
+.mini-project-colum .mini-project-box .box-content {
   color: #abb2bf;
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
   padding: 1rem;
 }
-.mini-box-header{
-    color: white;
-    font-size: 2rem;
-    margin-block: 0.5rem;
+.mini-box-header {
+  color: white;
+  font-size: 2rem;
+  margin-block: 0.5rem;
 }
-.box-link{
-    padding: 0.4rem 1rem;
-    border: 1px solid #c778dd;
-    transition: all .3s;
-    margin-block: 0.5rem;
+.box-link {
+  padding: 0.4rem 1rem;
+  border: 1px solid #c778dd;
+  transition: all 0.3s;
+  margin-block: 0.5rem;
 }
-.box-link:hover{
-background-color: hsl(287, 60%, 67%,20%);
-
-
+.box-link:hover {
+  background-color: hsl(287, 60%, 67%, 20%);
 }
